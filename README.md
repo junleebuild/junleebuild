@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jun 👋
 
-<!--
-**junleebuild/junleebuild** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Infrastructure Learner | GPU • LLM Inference • Systems Optimization
 
-Here are some ideas to get you started:
+I am currently focused on learning and building practical skills in AI infrastructure, including GPU-based computing, LLM inference optimization, and system-level performance understanding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I document my learning process through projects, experiments, and notes, aiming to grow into an AI infrastructure engineer capable of working on large-scale model deployment and performance optimization.
+
+## 🔧 Currently Learning
+• Computer systems fundamentals  
+• Python for model inference  
+• GPU and performance concepts  
+
+## 🚀 Goal
+To grow into an AI infrastructure engineer working on large-scale model deployment and system optimization.
+
