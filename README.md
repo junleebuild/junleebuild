@@ -1,16 +1,9 @@
-# Hi, I'm Jun 👋
+# Yeonjun Lee — Founder & CEO, [JunleeBuild Co., Ltd.](https://github.com/junleebuild-co)
 
-AI Infrastructure Learner | GPU • LLM Inference • Systems Optimization
+Building real-time AI broadcast automation and Remote MCP developer tools for creators and teams in Korea, Japan, and globally.
 
-I am currently focused on learning and building practical skills in AI infrastructure, including GPU-based computing, LLM inference optimization, and system-level performance understanding.
-
-I document my learning process through projects, experiments, and notes, aiming to grow into an AI infrastructure engineer capable of working on large-scale model deployment and performance optimization.
-
-## 🔧 Currently Learning
-• Computer systems fundamentals  
-• Python for model inference  
-• GPU and performance concepts  
-
-## 🚀 Goal
-To grow into an AI infrastructure engineer working on large-scale model deployment and system optimization.
-
+- **Company**: [JunleeBuild Co., Ltd.](https://junleebuild.com) · GitHub Org: [@junleebuild-co](https://github.com/junleebuild-co)
+- **Flagship Product**: [CasterDesk](https://casterdesk.com) — Live audio broadcast assistant & AI co-host (**Auro**) for KR/JP Spoon Radio creators (Web + macOS/Windows)
+- **Remote MCP Services**: [ConnectorMCP](https://connectormcp.com) · [Biseosil (무급비서실)](https://biseosil.com)
+- **Startup Programs**: NVIDIA Inception Member · Microsoft for Startups · AWS Activate · Google for Startups Cloud Program
+- **Contact**: support@junleebuild.com
